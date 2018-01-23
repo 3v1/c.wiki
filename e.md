@@ -2,18 +2,15 @@
 http://blog.sina.com.cn/s/articlelist_1300871220_0_1.html
 和讯直播
 http://zhibo.hexun.com/539/default.html
-分析判断，顶底提示。
 
 ### Wu2198`龘龘囗`
 http://blog.sina.com.cn/s/articlelist_1216826604_0_1.html
 新浪财经直播
 http://live.finance.sina.com.cn/bozhu/1216826604
 http://weibo.com/wu2198
-顶底提示。中短线版块仓位提示，大跌警示7.1-1次。
  
 ### 冯矿伟`龘龘囗`
 http://blog.sina.com.cn/s/articlelist_1504965870_0_1.html
-趋势判断，顶底提示。
 
 ### Anmin0001`龘囗囗`
 http://blog.sina.com.cn/s/articlelist_1253386310_0_1.html
