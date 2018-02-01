@@ -1,1 +1,8 @@
-欢迎大家访问<a href="http://write.blog.csdn.net/postlist" target="_blank">麦田里的码农</a>
+<script type="text/javascript">  
+    $(document).ready(function() {  
+        //为超链接加上target='_blank'属性  
+        $('a[href^="http"]').each(function() {  
+            $(this).attr('target', '_blank');  
+        });  
+    });  
+</script>  
