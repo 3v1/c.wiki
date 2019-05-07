@@ -13,3 +13,13 @@ https://zh.wikipedia.org/wiki/八卦
 #### 太极
 https://zh.wikipedia.org/wiki/太極
 ![](https://upload.wikimedia.org/wikipedia/commons/1/17/Yin_yang.svg)
+image::sunset.jpg[]
+
+image::sunset.jpg[Sunset]
+
+.A mountain sunset
+[#img-sunset]
+[caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
+image::sunset.jpg[Sunset,300,200]
+
+image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
