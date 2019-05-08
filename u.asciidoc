@@ -12,7 +12,7 @@ https://zh.wikipedia.org/wiki/八卦
 ```
 #### 太极
 https://zh.wikipedia.org/wiki/太極
-![](https://pbs.twimg.com/profile_images/1112734472405815296/CHKKWPO7.png)
+![](https://upload.wikimedia.org/wikipedia/commons/1/17/Yin_yang.svg)
 image::sunset.jpg[]
 
 image::sunset.jpg[Sunset]
@@ -22,4 +22,4 @@ image::sunset.jpg[Sunset]
 [caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
 image::sunset.jpg[Sunset,300,200]
 
-image::https://upload.wikimedia.org/wikipedia/commons/1/17/Yin_yang.svg[GitHub mascot]
+image::https://pbs.twimg.com/profile_images/1112734472405815296/CHKKWPO7.png[GitHub mascot]
