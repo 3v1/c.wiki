@@ -1,5 +1,6 @@
 * [[中文文档]]
   * [[使用方法|How-to-use]] ( [[Chrome浏览器|使用Chrome浏览器]]、[[Firefox浏览器|使用Firefox浏览器]]、[安卓版](https://www.flickr.com/photos/javh/5448336655) )
+
 <details><summary>风险自理Use At Your Own Risk🔞</summary>
 
 ### NSFW🔞
