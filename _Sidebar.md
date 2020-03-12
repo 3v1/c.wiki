@@ -1,5 +1,10 @@
 * [[中文文档]]
-  * [[使用方法|How-to-use]] ( [[Chrome浏览器|使用Chrome浏览器]]、[[Firefox浏览器|使用Firefox浏览器]]、[安卓版](https://github.com/XX-net/XX-Net/wiki/%E5%AE%89%E5%8D%93%E7%89%88) )
+  * [[使用方法|How-to-use]] ( [[Chrome浏览器|使用Chrome浏览器]]、[[Firefox浏览器|使用Firefox浏览器]]、[安卓版](https://www.flickr.com/photos/javh/5448336655) )
+<details><summary>风险自理Use At Your Own Risk🔞</summary>
+
+### NSFW🔞
+
+</details>
   * [[X-Tunnel使用教程]]
   * [[如何开启IPv6]]
   * [[更新方法|How-to-update]]
